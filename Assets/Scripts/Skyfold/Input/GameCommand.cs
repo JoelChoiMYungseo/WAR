@@ -22,7 +22,15 @@ namespace Skyfold
         public bool secondaryDown;      // 락온 해제
         public bool flipForm;           // 손바닥 뒤집기 / B버튼 / F키
         public bool execute;            // 중앙 버튼 / "출격" 음성 / 스페이스
+        // --- VR 확장(후방 호환: 기존 소스는 기본값 → ray 하나로 동작) ---
+        public bool hasPick; public Ray pickRay;   // 대상 지정(시선). 없으면 ray
+        public bool hasDrag; public Ray dragRay;   // 경로 드래그(손). 없으면 ray
+        public AimMode aim; public float pinchStrength;
     }
+    public enum AimMode { Mouse, Controller, Head, HandRay, Gaze }
+
+    /// <summary>InputLayer 소스 우선순위(큰 값 먼저). 미구현 시 0.</summary>
+    public interface IPointerPriority { int Priority { get; } }
 
     /// <summary>Meta Hand+Eye 구현체는 이 인터페이스만 만들면 된다(추후).</summary>
     public interface IPointerSource { bool TryGet(out PointerState s); }

@@ -6,7 +6,12 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 99c9720ab356a0642a771bea13969a05
+    path: Assets/Scenes/Skyfold_VR.unity
+    guid: a14869b5f5eea804b8d7f53b61176325
+  - enabled: 1
+    path: Assets/Scenes/Skyfold_GazeTest.unity
+    guid: ab7caff1021fb504ba71e5567c61be7b
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: a54bcf91fcd226548ad112fd04d424cf, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: c8e7c72099bbe7f46abcc2e9ec463487, type: 2}

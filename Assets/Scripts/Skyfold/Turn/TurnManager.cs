@@ -40,10 +40,11 @@ namespace Skyfold
         {
             if (Phase != Phase.Resolve) return;
             if (o == Outcome.Victory) Set(Phase.Victory);
-            else if (o == Outcome.Defeat || Turn >= TurnLimit) Set(Phase.Defeat);
+            else if (o == Outcome.Defeat || (TurnLimit > 0 && Turn >= TurnLimit)) Set(Phase.Defeat);   // TurnLimit 0 = 무제한(챌린지)
             else Set(Phase.Reward);
         }
 
+        public void Abort() { Set(Phase.Defeat); }   // 챌린지 종료/포기
         public void NextTurn() { if (Phase != Phase.Reward) return; Turn++; Set(Phase.Plan); }
         void Set(Phase p) { Phase = p; PhaseChanged?.Invoke(p); }
     }

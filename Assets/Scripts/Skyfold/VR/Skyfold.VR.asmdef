@@ -1,0 +1,11 @@
+{
+    "name": "Skyfold.VR",
+    "rootNamespace": "Skyfold.VR",
+    "references": ["Skyfold.Runtime", "Skyfold.Input.XR", "Unity.InputSystem", "Oculus.VR", "Unity.XR.Hands", "UnityEngine.UI"],
+    "autoReferenced": true,
+    "defineConstraints": ["SKYFOLD_XR_HANDS", "SKYFOLD_META_CORE"],
+    "versionDefines": [
+        { "name": "com.unity.xr.hands", "expression": "", "define": "SKYFOLD_XR_HANDS" },
+        { "name": "com.meta.xr.sdk.core", "expression": "", "define": "SKYFOLD_META_CORE" }
+    ]
+}

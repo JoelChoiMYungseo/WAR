@@ -41,9 +41,7 @@ def build_hover():
     M.prim("cyl", (0.014, -0.010, -0.0135), (0.009, 0.009, 0.0025), mat="Glow", axis="z", mirror=True)
     M.prim("cyl", (0, -0.034, 0), (0.012, 0.012, 0.010), mat="Dark", axis="z")  # rear engine, tilted down
     M.prim("cyl", (0, -0.0345, -0.0065), (0.009, 0.009, 0.002), mat="Glow", axis="z")
-    # landing legs
-    M.prim("cyl", (0, 0.022, -0.010), (0.002, 0.002, 0.010), mat="Dark", axis="z", seg=4)
-    M.prim("cyl", (0.012, -0.020, -0.011), (0.002, 0.002, 0.012), mat="Dark", axis="z", seg=4, mirror=True)
+    # (런6: 착륙다리 제거 — 텍스처/베벨 후 ≤1000 tris 예산 때문. 호버는 공중 전용)
     M.prim("box", (0, 0.002, 0.0095), (0.004, 0.030, 0.0012), mat="Accent")
     return M.finish()
 

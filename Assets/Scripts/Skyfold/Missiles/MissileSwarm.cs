@@ -22,12 +22,24 @@ namespace Skyfold
             var mat = Vis.LineMat();
             for (int i = 0; i < Cap; i++)
             {
-                var m = new M(); var go = Vis.Prim(PrimitiveType.Sphere, transform, new Color(1f, .9f, .5f), Vector3.zero, Vector3.one * .015f);
+                var m = new M(); var go = NewBody();
                 go.gameObject.name = "Missile"; m.tr = go; m.trail = go.gameObject.AddComponent<TrailRenderer>();
                 m.trail.time = .6f; m.trail.widthMultiplier = .012f; m.trail.material = mat; m.trail.startColor = new Color(1f, .8f, .4f, 1f); m.trail.endColor = new Color(1f, .4f, .2f, 0f);
                 m.trail.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off;
                 go.gameObject.SetActive(false); pool[i] = m;
             }
+        }
+
+        /// <summary>미사일 비주얼: 슬롯 프리팹이 있으면 사용, 없으면 구체.</summary>
+        Transform NewBody()
+        {
+            var slot = Game.Current != null && Game.Current.visuals != null ? Game.Current.visuals.missile : null;
+            if (slot == null) return Vis.Prim(PrimitiveType.Sphere, transform, new Color(1f, .9f, .5f), Vector3.zero, Vector3.one * .015f);
+            var root = new GameObject("Missile").transform; root.SetParent(transform, false);
+            var inst = Instantiate(slot, root); foreach (var c in inst.GetComponentsInChildren<Collider>()) Destroy(c);
+            var rs = inst.GetComponentsInChildren<Renderer>();
+            if (rs.Length > 0) { var b = rs[0].bounds; foreach (var r in rs) b.Encapsulate(r.bounds); float sz = Mathf.Max(b.size.x, b.size.y, b.size.z); if (sz > 1e-5f) inst.transform.localScale = Vector3.one * (0.03f / sz); }
+            return root;
         }
 
         public void Begin() { clock = 0; pending.Clear(); foreach (var m in pool) Release(m); }
@@ -60,6 +72,7 @@ namespace Skyfold
             m.fanDir = d; m.dir = d; m.age = 0; m.speed = speedStart; m.target = p.target; m.from = p.from;
             m.tr.position = p.from.transform.position + Vector3.up * .02f;
             m.tr.gameObject.SetActive(true); m.trail.Clear(); m.on = true; ActiveCount++;
+            GameEvents.Emit(SkyEvent.MissileLaunch, m.tr.position);
         }
 
         void Step(M m, float dt)
@@ -78,15 +91,16 @@ namespace Skyfold
         }
 
         Unit LivingNearest(Vector3 p) { var g = Game.Current; return g == null ? null : CombatSim.Nearest(p, g.sim.enemies); }
-        void Hit(M m) { m.target.TakeDamage(damage); Release(m); }
+        void Hit(M m) { GameEvents.Emit(SkyEvent.MissileHit, m.target.transform.position); m.target.TakeDamage(Dmg(m.target)); Release(m); }
+        float Dmg(Unit t) { var g = Game.Current; return g != null && g.sim != null ? g.sim.DamageAgainst(t, damage) : damage; }
         void Release(M m) { if (m.on) ActiveCount--; m.on = false; m.target = null; if (m.tr) m.tr.gameObject.SetActive(false); }
 
         /// <summary>실행 시간 종료 시 남은 미사일 강제 명중(판정 단계에서 결과 확정).</summary>
         public void ForceResolve()
         {
-            foreach (var p in pending) if (p.target != null && p.target.Alive && p.from != null && p.from.Alive) p.target.TakeDamage(damage);
+            foreach (var p in pending) if (p.target != null && p.target.Alive && p.from != null && p.from.Alive) { GameEvents.Emit(SkyEvent.MissileHit, p.target.transform.position); p.target.TakeDamage(Dmg(p.target)); }
             pending.Clear();
-            foreach (var m in pool) if (m.on) { if (m.target != null && m.target.Alive) m.target.TakeDamage(damage); Release(m); }
+            foreach (var m in pool) if (m.on) { if (m.target != null && m.target.Alive) { GameEvents.Emit(SkyEvent.MissileHit, m.target.transform.position); m.target.TakeDamage(Dmg(m.target)); } Release(m); }
         }
     }
 }

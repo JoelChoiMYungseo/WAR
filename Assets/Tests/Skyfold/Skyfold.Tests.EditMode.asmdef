@@ -1,0 +1,10 @@
+{
+    "name": "Skyfold.Tests.EditMode",
+    "rootNamespace": "Skyfold.Tests",
+    "references": ["Skyfold.Runtime", "UnityEngine.TestRunner", "UnityEditor.TestRunner"],
+    "includePlatforms": ["Editor"],
+    "overrideReferences": true,
+    "precompiledReferences": ["nunit.framework.dll"],
+    "defineConstraints": ["UNITY_INCLUDE_TESTS"],
+    "autoReferenced": false
+}

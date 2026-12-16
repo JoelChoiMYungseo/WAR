@@ -33,12 +33,10 @@ def build_frigate():  # E4 호위함 (원점=수면 중심, 흘수선 아래 포
     M.prim("box", (0, -0.016, 0.031), (0.018, 0.0025, 0.004), mat="EAccent")
     # 대공 미사일 발사기 (좌우 2기, 위로 기울임)
     M.prim("box", (0.008, 0.030, 0.0085), (0.008, 0.022, 0.005), rot=(18, 0, 0), mat="EAccent", mirror=True)
-    M.prim("box", (0.008, 0.038, 0.0105), (0.005, 0.004, 0.004), rot=(18, 0, 0), mat="EGlow", mirror=True)
-    # 함수 포탑 / 함미 CIWS
+    # 함수 포탑 / 함미 CIWS (런6: tris 절감 위해 SAM 글로우·함미 글로우 박스 제거, 함미 글로우는 포탑 센서로 대체)
     M.prim("cyl", (0, 0.055, 0.007), (0.010, 0.010, 0.006), mat="EHull", axis="z", seg=6)
     M.prim("cyl", (0, 0.062, 0.0075), (0.003, 0.012, 0.003), mat="Dark", seg=4)
     M.prim("cyl", (0, -0.052, 0.008), (0.009, 0.009, 0.008), mat="EHull", axis="z", seg=6)
-    M.prim("box", (0, -0.072, 0.003), (0.028, 0.002, 0.004), mat="EGlow")
     return M.finish()
 
 def build_ecm():  # E5 교란기 (원점=기체 중심)
@@ -74,6 +72,7 @@ def build_battery():  # 보스 포대 (원점=장착면 바닥 중심. 보스 �
 NEW = (("Enemy_AAGun", build_aa, (-0.55, 0.25, 0.0)), ("Enemy_Frigate", build_frigate, (-0.55, 0.0, 0.0)),
        ("Enemy_Jammer", build_ecm, (-0.55, -0.15, 0.2)), ("Boss_Battery", build_battery, (-0.55, -0.3, 0.0)))
 for fn, b, pos in NEW:
+    if "ONLY" in globals() and fn not in ONLY: continue   # 일부만 재생성할 때 ONLY={"Enemy_Frigate"}
     old = bpy.data.objects.get(fn)
     if old: bpy.data.objects.remove(old, do_unlink=True)
     o = b()

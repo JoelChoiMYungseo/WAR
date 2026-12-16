@@ -1,0 +1,12 @@
+{
+    "name": "Skyfold.VR.Editor",
+    "rootNamespace": "Skyfold.VR.EditorTools",
+    "references": ["Skyfold.Runtime", "Skyfold.VR", "Skyfold.Input.XR", "Oculus.VR", "Oculus.VR.Editor", "Unity.XR.OpenXR", "Unity.XR.Management", "Unity.XR.Management.Editor", "Unity.XR.Hands", "Unity.InputSystem"],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": false,
+    "defineConstraints": ["SKYFOLD_XR_HANDS", "SKYFOLD_META_CORE"],
+    "versionDefines": [
+        { "name": "com.unity.xr.hands", "expression": "", "define": "SKYFOLD_XR_HANDS" },
+        { "name": "com.meta.xr.sdk.core", "expression": "", "define": "SKYFOLD_META_CORE" }
+    ]
+}

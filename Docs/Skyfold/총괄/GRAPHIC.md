@@ -33,5 +33,9 @@
 ### 런 5 (2026-12-16, 텍스처 전환)
 - 단색→알베도/노말/러프니스(/emit) 전환: skytex.py(베벨→Smart UV→Cycles Bake), 12 FBX 재출력, 머티리얼 모델당 1개 `SKY_<모델>`, 텍스처 `Assets\Art\Skyfold\Textures\`
 - 규칙 `GRAPHIC\아트규칙.md`, 해상도 표 `모델목록.md`. 알베도 알파=스무스니스. 전후 컷 `shots\run5_textured.png`
-- 한계: Frigate 777 tris(>700), Missile은 시트 컷에서 안 보임(초소형), Preview.unity는 QA가 Play 중이라 미갱신(프리팹은 자동 반영)
+- 한계: Preview.unity는 QA가 Play 중이라 미갱신(프리팹은 자동 반영)
 - 사고: Unity execute_code `replay`를 잘못 눌러 QA 스니펫(Campaign.Reset/AutoPlay.Begin) 1회 재실행 → war-qa-r2에 통보
+
+### 런 6 (2026-12-17, 후속 수정)
+- Missile 미표시=TrailRenderer bounds 탓(모델 정상). Frigate 777→645, Hover 1058→926(다리 제거). 전체 예산 ≈16.9k tris, 판정 OK
+- 확대 컷 run6_missile_detail.png로 노말·스무스니스 효과 확인. skymodels3.py는 BOM 있음(exec 시 utf-8-sig)

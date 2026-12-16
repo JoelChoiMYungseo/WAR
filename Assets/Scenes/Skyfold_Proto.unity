@@ -119,7 +119,7 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
---- !u!1 &939480447
+--- !u!1 &546669324
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -127,12 +127,8 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 939480453}
-  - component: {fileID: 939480452}
-  - component: {fileID: 939480451}
-  - component: {fileID: 939480450}
-  - component: {fileID: 939480449}
-  - component: {fileID: 939480448}
+  - component: {fileID: 546669326}
+  - component: {fileID: 546669325}
   m_Layer: 0
   m_Name: SkyfoldGame
   m_TagString: Untagged
@@ -140,83 +136,32 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &939480448
+--- !u!114 &546669325
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 939480447}
+  m_GameObject: {fileID: 546669324}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 278530a48bc482f45ac226674bdf4cef, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Skyfold.Runtime::Skyfold.Game
-  operation: {fileID: 11400000, guid: 467b4885dfd60674ab8a1ef07b9ff95f, type: 2}
+  catalog: {fileID: 11400000, guid: c98b6d4fed576e14188b2fce6928ef12, type: 2}
+  visuals: {fileID: 11400000, guid: 7b4592a29eb857f4ca0f069152bc6ca8, type: 2}
+  audioTable: {fileID: 11400000, guid: b7320e56a45c9b14081a63f5298d6292, type: 2}
+  operation: {fileID: 0}
   message: 
---- !u!114 &939480449
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 939480447}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8afca49cf48d7da4c99d9ed7adb63ce8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Skyfold.Runtime::Skyfold.InputLayer
-  aimAssistRadius: 0.03
---- !u!114 &939480450
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 939480447}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 544477e92dd79b644ad4be86fd0cbbc8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Skyfold.Runtime::Skyfold.MouseSimPointer
---- !u!114 &939480451
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 939480447}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a8af223a8b4b14b4eab5d6f2440219b9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Skyfold.Runtime::Skyfold.ControllerPointer
---- !u!114 &939480452
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 939480447}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 85e6f3e0eefcf174483acb54bd02115f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Skyfold.Runtime::Skyfold.MissileSwarm
-  damage: 1
-  hitRadius: 0.04
-  boostTime: 0.4
-  speedStart: 0.9
-  speedEnd: 2.4
-  fanDegrees: 55
-  fanPitch: 35
---- !u!4 &939480453
+  rejectFlash: 0
+  debugAllCards: 0
+--- !u!4 &546669326
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 939480447}
+  m_GameObject: {fileID: 546669324}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
@@ -225,7 +170,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1191456365
+--- !u!1 &1022643581
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -233,8 +178,8 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 1191456367}
-  - component: {fileID: 1191456366}
+  - component: {fileID: 1022643583}
+  - component: {fileID: 1022643582}
   m_Layer: 0
   m_Name: Directional Light
   m_TagString: Untagged
@@ -242,13 +187,13 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!108 &1191456366
+--- !u!108 &1022643582
 Light:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1191456365}
+  m_GameObject: {fileID: 1022643581}
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 1
@@ -307,13 +252,13 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
---- !u!4 &1191456367
+--- !u!4 &1022643583
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1191456365}
+  m_GameObject: {fileID: 1022643581}
   serializedVersion: 2
   m_LocalRotation: {x: 0.3303661, y: -0.24321036, z: 0.08852133, w: 0.9076734}
   m_LocalPosition: {x: 0, y: 0, z: 0}
@@ -322,7 +267,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1822977690
+--- !u!1 &1172105652
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -330,9 +275,9 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 1822977693}
-  - component: {fileID: 1822977692}
-  - component: {fileID: 1822977691}
+  - component: {fileID: 1172105655}
+  - component: {fileID: 1172105654}
+  - component: {fileID: 1172105653}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -340,21 +285,21 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!81 &1822977691
+--- !u!81 &1172105653
 AudioListener:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1822977690}
+  m_GameObject: {fileID: 1172105652}
   m_Enabled: 1
---- !u!20 &1822977692
+--- !u!20 &1172105654
 Camera:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1822977690}
+  m_GameObject: {fileID: 1172105652}
   m_Enabled: 1
   serializedVersion: 2
   m_ClearFlags: 2
@@ -399,13 +344,13 @@ Camera:
   m_OcclusionCulling: 1
   m_StereoConvergence: 10
   m_StereoSeparation: 0.022
---- !u!4 &1822977693
+--- !u!4 &1172105655
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1822977690}
+  m_GameObject: {fileID: 1172105652}
   serializedVersion: 2
   m_LocalRotation: {x: 0.24634881, y: 0, z: 0, w: 0.96918124}
   m_LocalPosition: {x: 0, y: 1.5, z: -2.3}
@@ -418,6 +363,6 @@ Transform:
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
-  - {fileID: 1822977693}
-  - {fileID: 1191456367}
-  - {fileID: 939480453}
+  - {fileID: 1172105655}
+  - {fileID: 1022643583}
+  - {fileID: 546669326}
