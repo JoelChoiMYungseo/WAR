@@ -1,0 +1,6 @@
+{
+    "name": "Skyfold.Editor",
+    "rootNamespace": "Skyfold.EditorTools",
+    "references": ["Skyfold.Runtime"],
+    "includePlatforms": ["Editor"]
+}

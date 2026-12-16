@@ -1,0 +1,6 @@
+{
+    "name": "Skyfold.Runtime",
+    "rootNamespace": "Skyfold",
+    "references": ["Unity.InputSystem"],
+    "autoReferenced": true
+}

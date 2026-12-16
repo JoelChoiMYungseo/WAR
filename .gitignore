@@ -28,3 +28,7 @@
 .utmp/
 sysinfo.txt
 crashlytics-build.properties
+
+# Skyfold 원본/레퍼 (대용량, 로컬 전용)
+Docs/Skyfold/GameDesign_Skyfold_2026Nov.html
+Docs/Skyfold/ref/
