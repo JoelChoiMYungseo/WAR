@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65f697c0c123b124f8e90fb58639232a, type: 3}
+  m_Name: Catalog
+  m_EditorClassIdentifier: Skyfold.Runtime::Skyfold.OperationCatalog
+  operations:
+  - {fileID: 11400000, guid: ff766fa0ba0764b4e82a245113522e77, type: 2}
+  - {fileID: 11400000, guid: 079ec879dbeb5364b8ca0eac98f9f25c, type: 2}
+  - {fileID: 11400000, guid: 75402f5ac6700ca43a66aed078d86cf5, type: 2}
+  - {fileID: 11400000, guid: 8177f3eb70becca409221817799809f6, type: 2}
+  - {fileID: 11400000, guid: 6f861a9e0c08f2644a1048bfda0c45ba, type: 2}
+  - {fileID: 11400000, guid: 52b3b1f9768dae14b8cfe300643dbdc8, type: 2}
+  - {fileID: 11400000, guid: f7bcedc02a10fbe4ca1bae0585e2a351, type: 2}
+  - {fileID: 11400000, guid: 7d870f1625897dc4799f8e97fa5beb93, type: 2}
+  - {fileID: 11400000, guid: c2ebe0fa285dc6c4c8a5ad9a76ddc495, type: 2}
+  - {fileID: 11400000, guid: 30b9bacde30d0db4eb211b17d131cae6, type: 2}
+  - {fileID: 11400000, guid: 5eca60e6398dcdf45abd533e93addcf9, type: 2}
+  cards:
+  - {fileID: 11400000, guid: dd57e8fc230915246b934c70e617150e, type: 2}
+  - {fileID: 11400000, guid: a2fc1493ef4f72c438e344609deb3083, type: 2}
+  - {fileID: 11400000, guid: 5f2db57b5c5749047bb9f4bbdd4c1b9e, type: 2}
+  - {fileID: 11400000, guid: dcdaf538909b93843923a2a23782acca, type: 2}
+  - {fileID: 11400000, guid: 9040960751670f14dae71efabfe9c645, type: 2}
+  - {fileID: 11400000, guid: 3e3a1dfda61198541b2abaca9816e5a5, type: 2}
+  - {fileID: 11400000, guid: 396eb8e72c5cdfa478e5d98689814177, type: 2}
+  - {fileID: 11400000, guid: a2a92905e036b764c9351a759382f859, type: 2}

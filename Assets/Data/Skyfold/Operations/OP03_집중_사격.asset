@@ -1,0 +1,95 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c40584e3d0bbcc043afed4a9a692bf92, type: 3}
+  m_Name: "OP03_\uC9D1\uC911_\uC0AC\uACA9"
+  m_EditorClassIdentifier: Skyfold.Runtime::Skyfold.OperationData
+  id: OP03
+  displayName: "\uC9D1\uC911 \uC0AC\uACA9"
+  unlockAfter: OP02
+  timeOfDay: 1
+  timeOfDayEnd: 1
+  goal: 1
+  goalKind: 1
+  goalCount: 2
+  goalText: "E2 2\uAE30 \uACA9\uCD94"
+  turnLimit: 6
+  executeSeconds: 5
+  endless: 0
+  bossPhases: 0
+  allies:
+  - label: Alpha
+    position: {x: -0.7, y: 0.2, z: -0.5}
+    form: 0
+    hp: 5
+    lockJet: 2
+    lockHover: 6
+    jetRange: 1
+    hoverRange: 0.12
+  - label: Bravo
+    position: {x: -0.58, y: 0.23, z: -0.35}
+    form: 0
+    hp: 5
+    lockJet: 2
+    lockHover: 6
+    jetRange: 1
+    hoverRange: 0.12
+  - label: Charlie
+    position: {x: -0.45999998, y: 0.26, z: -0.19999999}
+    form: 0
+    hp: 5
+    lockJet: 2
+    lockHover: 6
+    jetRange: 1
+    hoverRange: 0.12
+  enemies:
+  - kind: 1
+    position: {x: 0.6670852, y: 0.24910203, z: -0.44981408}
+    phase: 1
+  - kind: 1
+    position: {x: 0.4960583, y: 0.3069944, z: -0.38416678}
+    phase: 1
+  - kind: 1
+    position: {x: 0.14746213, y: 0.4147095, z: 0.57418865}
+    phase: 1
+  - kind: 0
+    position: {x: 0.42192146, y: 0.39057606, z: 0.31614542}
+    phase: 1
+  - kind: 0
+    position: {x: 0.6239688, y: 0.314655, z: -0.18985109}
+    phase: 1
+  - kind: 0
+    position: {x: 0.09661883, y: 0.40007627, z: -0.34492537}
+    phase: 1
+  startCards:
+  - {fileID: 11400000, guid: dd57e8fc230915246b934c70e617150e, type: 2}
+  - {fileID: 11400000, guid: a2fc1493ef4f72c438e344609deb3083, type: 2}
+  startCardPick: 0
+  rewardCard: {fileID: 11400000, guid: 5f2db57b5c5749047bb9f4bbdd4c1b9e, type: 2}
+  upgrade: 1
+  upgradeValue: 0
+  upgradeText: "\uB77D\uC628 \uD55C\uB3C4+1"
+  recommendedLock: 3
+  difficulty: 3
+  stars:
+  - type: 0
+    n: 0
+    kind: 0
+    text: "\uD074\uB9AC\uC5B4"
+  - type: 3
+    n: 3
+    kind: 0
+    text: "\uD55C \uD45C\uC801 2\uBC1C \uC774\uC0C1 3\uD68C"
+  - type: 1
+    n: 0
+    kind: 0
+    text: "\uBB34\uD53C\uD574"
+  intent: "\uAC19\uC740 \uC801 2\uBC1C \uC9D1\uC911"

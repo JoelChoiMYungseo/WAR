@@ -1,0 +1,472 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 57a9e83ea36b03e4fb7924cad42193c4, type: 3}
+  m_Name: AudioTable
+  m_EditorClassIdentifier: Skyfold.Runtime::Skyfold.SkyfoldAudioTable
+  entries:
+  - ev: 0
+    clips:
+    - {fileID: 8300000, guid: 83b29f1387691224aa40ccb8f7d07268, type: 3}
+    bus: 1
+    spatial: 0
+    loop: 0
+    volume: 0.8
+    pitchJitter: 0
+    minInterval: 0
+    clipNames:
+    - sfx_pinch_01
+  - ev: 1
+    clips:
+    - {fileID: 8300000, guid: 75f07873e95365344b4a3fbd8d24faa0, type: 3}
+    bus: 0
+    spatial: 1
+    loop: 0
+    volume: 0.6
+    pitchJitter: 0
+    minInterval: 0.08
+    clipNames:
+    - sfx_target_hover_01
+  - ev: 2
+    clips:
+    - {fileID: 8300000, guid: b0e1fa406182cc04b93af6e0e1afa03f, type: 3}
+    bus: 0
+    spatial: 1
+    loop: 0
+    volume: 1
+    pitchJitter: 0
+    minInterval: 0
+    clipNames:
+    - sfx_lockon_confirm_01
+  - ev: 3
+    clips:
+    - {fileID: 8300000, guid: 90e74022aac569444b46caff108f4f0d, type: 3}
+    bus: 0
+    spatial: 1
+    loop: 0
+    volume: 1
+    pitchJitter: 0
+    minInterval: 0
+    clipNames:
+    - sfx_lockon_stack_01
+  - ev: 4
+    clips:
+    - {fileID: 8300000, guid: 83ac0b0f65893f0408f27fafa67044f5, type: 3}
+    bus: 0
+    spatial: 1
+    loop: 0
+    volume: 1
+    pitchJitter: 0
+    minInterval: 0
+    clipNames:
+    - sfx_lockon_cancel_01
+  - ev: 5
+    clips:
+    - {fileID: 8300000, guid: 83ac0b0f65893f0408f27fafa67044f5, type: 3}
+    bus: 0
+    spatial: 1
+    loop: 0
+    volume: 1
+    pitchJitter: 0
+    minInterval: 0.15
+    clipNames:
+    - sfx_lockon_cancel_01
+  - ev: 6
+    clips:
+    - {fileID: 8300000, guid: f55f6f7ab4faab448b95abeb457da62b, type: 3}
+    bus: 0
+    spatial: 1
+    loop: 1
+    volume: 0.6
+    pitchJitter: 0
+    minInterval: 0
+    clipNames:
+    - sfx_path_draw_loop_01
+  - ev: 7
+    clips:
+    - {fileID: 8300000, guid: b1afe31509a340549ad45ec08c048688, type: 3}
+    bus: 0
+    spatial: 1
+    loop: 0
+    volume: 1
+    pitchJitter: 0
+    minInterval: 0
+    clipNames:
+    - sfx_path_commit_01
+  - ev: 8
+    clips:
+    - {fileID: 8300000, guid: ed7a462466c04c44b84e3fceeff3ff48, type: 3}
+    bus: 0
+    spatial: 1
+    loop: 0
+    volume: 1
+    pitchJitter: 0
+    minInterval: 0
+    clipNames:
+    - sfx_form_jet_01
+  - ev: 9
+    clips:
+    - {fileID: 8300000, guid: 9197d220287fd804388b4bf38387b37d, type: 3}
+    bus: 0
+    spatial: 1
+    loop: 0
+    volume: 1
+    pitchJitter: 0
+    minInterval: 0
+    clipNames:
+    - sfx_form_hover_01
+  - ev: 10
+    clips:
+    - {fileID: 8300000, guid: f4e79f963bb569a499f17fc2897ef5af, type: 3}
+    bus: 1
+    spatial: 0
+    loop: 0
+    volume: 0.7
+    pitchJitter: 0
+    minInterval: 0.5
+    clipNames:
+    - sfx_diorama_grab_01
+  - ev: 11
+    clips:
+    - {fileID: 8300000, guid: 7078bb77958033849879b59e14f2d5bb, type: 3}
+    bus: 1
+    spatial: 0
+    loop: 0
+    volume: 1
+    pitchJitter: 0
+    minInterval: 0
+    clipNames:
+    - sfx_card_open_01
+  - ev: 12
+    clips:
+    - {fileID: 8300000, guid: b9dd946c8bafb37479f553d06782a6e3, type: 3}
+    bus: 1
+    spatial: 0
+    loop: 0
+    volume: 1
+    pitchJitter: 0
+    minInterval: 0
+    clipNames:
+    - sfx_card_select_01
+  - ev: 13
+    clips:
+    - {fileID: 8300000, guid: 540fab70fa9033c42b7a3c58fddee195, type: 3}
+    bus: 1
+    spatial: 0
+    loop: 0
+    volume: 1
+    pitchJitter: 0
+    minInterval: 0
+    clipNames:
+    - sfx_card_use_01
+  - ev: 14
+    clips:
+    - {fileID: 8300000, guid: 7d1749d4e5fd8f14b96a2d9191135585, type: 3}
+    bus: 0
+    spatial: 1
+    loop: 0
+    volume: 1
+    pitchJitter: 0
+    minInterval: 0
+    clipNames:
+    - sfx_card_use_flare_01
+  - ev: 15
+    clips:
+    - {fileID: 8300000, guid: e75d06d62a7c0654b80722ff3ba13bb4, type: 3}
+    bus: 0
+    spatial: 1
+    loop: 0
+    volume: 1
+    pitchJitter: 0
+    minInterval: 0
+    clipNames:
+    - sfx_card_use_detour_01
+  - ev: 16
+    clips:
+    - {fileID: 8300000, guid: 7c17e1861c66ee34a9a727e666293331, type: 3}
+    bus: 0
+    spatial: 1
+    loop: 0
+    volume: 1
+    pitchJitter: 0
+    minInterval: 0
+    clipNames:
+    - sfx_card_use_support_01
+  - ev: 17
+    clips:
+    - {fileID: 8300000, guid: 90bcb1de47e25f640a97d9c415cfb8e9, type: 3}
+    bus: 1
+    spatial: 0
+    loop: 0
+    volume: 1
+    pitchJitter: 0
+    minInterval: 0
+    clipNames:
+    - sfx_ui_execute_01
+  - ev: 18
+    clips:
+    - {fileID: 8300000, guid: 06df6485de36c7d489f226ae9f24eecd, type: 3}
+    bus: 1
+    spatial: 0
+    loop: 0
+    volume: 1
+    pitchJitter: 0
+    minInterval: 0
+    clipNames:
+    - sfx_ui_voice_ok_01
+  - ev: 19
+    clips:
+    - {fileID: 8300000, guid: 672a8ff33cba05e48be800236ea3faef, type: 3}
+    - {fileID: 8300000, guid: f051b0a5be961b245b5fb3266d1ddc75, type: 3}
+    - {fileID: 8300000, guid: 83599e999cab7a440ac97abb96f5d134, type: 3}
+    bus: 0
+    spatial: 1
+    loop: 0
+    volume: 0.8
+    pitchJitter: 0.05
+    minInterval: 0.05
+    clipNames:
+    - sfx_missile_launch_01
+    - sfx_missile_launch_02
+    - sfx_missile_launch_03
+  - ev: 20
+    clips:
+    - {fileID: 8300000, guid: f759ab36df9a2a44a823749c870fbad6, type: 3}
+    bus: 0
+    spatial: 0
+    loop: 1
+    volume: 1
+    pitchJitter: 0
+    minInterval: 0
+    clipNames:
+    - sfx_missile_swarm_loop_01
+  - ev: 21
+    clips:
+    - {fileID: 8300000, guid: a24b24005960fdc4b98d5ac00007bf1d, type: 3}
+    bus: 0
+    spatial: 1
+    loop: 0
+    volume: 1
+    pitchJitter: 0
+    minInterval: 0
+    clipNames:
+    - sfx_missile_flyby_01
+  - ev: 22
+    clips:
+    - {fileID: 8300000, guid: b385a9b8c71ddce4aba7360112ab6cf7, type: 3}
+    - {fileID: 8300000, guid: c4a7358b6dc6ef145b93eba8f98ef1ec, type: 3}
+    bus: 0
+    spatial: 1
+    loop: 0
+    volume: 1
+    pitchJitter: 0.05
+    minInterval: 0.04
+    clipNames:
+    - sfx_missile_hit_01
+    - sfx_missile_hit_02
+  - ev: 23
+    clips:
+    - {fileID: 8300000, guid: 06a8a56fe48e63643bdce163971355dc, type: 3}
+    bus: 0
+    spatial: 1
+    loop: 0
+    volume: 1
+    pitchJitter: 0
+    minInterval: 0.05
+    clipNames:
+    - sfx_explosion_small_01
+  - ev: 24
+    clips:
+    - {fileID: 8300000, guid: 7cff2cee10587d84fa3c5722740f7897, type: 3}
+    bus: 0
+    spatial: 1
+    loop: 0
+    volume: 1
+    pitchJitter: 0
+    minInterval: 0
+    clipNames:
+    - sfx_explosion_large_01
+  - ev: 25
+    clips:
+    - {fileID: 8300000, guid: 3856fe2d2698bd1448b61928380ab8aa, type: 3}
+    bus: 0
+    spatial: 1
+    loop: 0
+    volume: 1
+    pitchJitter: 0
+    minInterval: 0.05
+    clipNames:
+    - sfx_enemy_down_01
+  - ev: 26
+    clips:
+    - {fileID: 8300000, guid: 5baf0b21668300a46ab1af89c61f4c94, type: 3}
+    bus: 0
+    spatial: 1
+    loop: 0
+    volume: 1
+    pitchJitter: 0
+    minInterval: 0
+    clipNames:
+    - sfx_enemy_down_boss_01
+  - ev: 27
+    clips:
+    - {fileID: 8300000, guid: c2c911c111184fb4693038b6d7980422, type: 3}
+    bus: 1
+    spatial: 0
+    loop: 0
+    volume: 0.8
+    pitchJitter: 0
+    minInterval: 0.3
+    clipNames:
+    - sfx_enemy_missile_warn_01
+  - ev: 28
+    clips:
+    - {fileID: 8300000, guid: 790054e79a6b41344af33ae4864975e8, type: 3}
+    bus: 1
+    spatial: 0
+    loop: 0
+    volume: 1
+    pitchJitter: 0
+    minInterval: 0
+    clipNames:
+    - sfx_judge_success_01
+  - ev: 29
+    clips:
+    - {fileID: 8300000, guid: 8d35be45173d52c4f92de43cf78c9428, type: 3}
+    bus: 1
+    spatial: 0
+    loop: 0
+    volume: 1
+    pitchJitter: 0
+    minInterval: 0
+    clipNames:
+    - sfx_judge_fail_01
+  - ev: 30
+    clips:
+    - {fileID: 8300000, guid: 0e4ebbe092ea40d4a9678fa0d5c36b8f, type: 3}
+    bus: 1
+    spatial: 0
+    loop: 0
+    volume: 1
+    pitchJitter: 0
+    minInterval: 0
+    clipNames:
+    - sfx_reward_card_01
+  - ev: 31
+    clips:
+    - {fileID: 8300000, guid: 8699632e4131e6a4a8e71dbdd511da80, type: 3}
+    bus: 1
+    spatial: 0
+    loop: 0
+    volume: 1
+    pitchJitter: 0
+    minInterval: 0
+    clipNames:
+    - sfx_ui_turn_start_01
+  - ev: 32
+    clips:
+    - {fileID: 8300000, guid: 19566cb122de6c14cb550255418f5d1e, type: 3}
+    bus: 1
+    spatial: 0
+    loop: 0
+    volume: 1
+    pitchJitter: 0
+    minInterval: 0
+    clipNames:
+    - sfx_ui_click_01
+  - ev: 33
+    clips:
+    - {fileID: 8300000, guid: 920ef1d8beee41a458fc9f64dc819bde, type: 3}
+    bus: 1
+    spatial: 0
+    loop: 0
+    volume: 1
+    pitchJitter: 0
+    minInterval: 0
+    clipNames:
+    - sfx_ui_hover_01
+  - ev: 34
+    clips:
+    - {fileID: 8300000, guid: cd37536b99275c048965981a7e5d4243, type: 3}
+    bus: 1
+    spatial: 0
+    loop: 0
+    volume: 1
+    pitchJitter: 0
+    minInterval: 0
+    clipNames:
+    - sfx_ui_back_01
+  - ev: 39
+    clips:
+    - {fileID: 8300000, guid: 843d0c1bad6588445aec53752749cf61, type: 3}
+    bus: 2
+    spatial: 0
+    loop: 1
+    volume: 1
+    pitchJitter: 0
+    minInterval: 0
+    clipNames:
+    - bgm_sunset_01
+  - ev: 40
+    clips:
+    - {fileID: 8300000, guid: 5ec07b465a02f944a83875b3df9c67da, type: 3}
+    bus: 2
+    spatial: 0
+    loop: 1
+    volume: 1
+    pitchJitter: 0
+    minInterval: 0
+    clipNames:
+    - bgm_day_01
+  - ev: 41
+    clips:
+    - {fileID: 8300000, guid: 308faa68043b46c4089b1bd39115819e, type: 3}
+    bus: 2
+    spatial: 0
+    loop: 1
+    volume: 1
+    pitchJitter: 0
+    minInterval: 0
+    clipNames:
+    - bgm_night_01
+  - ev: 42
+    clips:
+    - {fileID: 8300000, guid: e3d1327ad9df91842a958522f351a149, type: 3}
+    bus: 3
+    spatial: 0
+    loop: 1
+    volume: 1
+    pitchJitter: 0
+    minInterval: 0
+    clipNames:
+    - amb_plan_sunset_01
+  - ev: 43
+    clips:
+    - {fileID: 8300000, guid: d40c3eb9fb87c74478ae622677337863, type: 3}
+    bus: 3
+    spatial: 0
+    loop: 1
+    volume: 1
+    pitchJitter: 0
+    minInterval: 0
+    clipNames:
+    - amb_plan_day_01
+  - ev: 44
+    clips:
+    - {fileID: 8300000, guid: dcc6180e2051fd140956703e8db2d63f, type: 3}
+    bus: 3
+    spatial: 0
+    loop: 1
+    volume: 1
+    pitchJitter: 0
+    minInterval: 0
+    clipNames:
+    - amb_plan_night_01

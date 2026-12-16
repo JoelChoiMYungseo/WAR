@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d9747ac52301fd44a0089f98a59afaf, type: 3}
+  m_Name: "C01_\uD50C\uB808\uC5B4"
+  m_EditorClassIdentifier: Skyfold.Runtime::Skyfold.CardData
+  id: C01
+  displayName: "\uD50C\uB808\uC5B4"
+  effect: 0
+  target: 1
+  value: 3
+  usesPerOperation: 1
+  usesPerTurn: 0
+  description: "\uC774\uBC88 \uC2E4\uD589 \uB3D9\uC548 \uD574\uB2F9 \uAE30\uCCB4\uB97C
+    \uD5A5\uD55C \uC801 \uBBF8\uC0AC\uC77C N\uBC1C \uBB34\uD6A8 (N=3)"
+  todo: 0

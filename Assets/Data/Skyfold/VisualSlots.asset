@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d6e3dc04b28d7144b1f2be3a360cc98, type: 3}
+  m_Name: VisualSlots
+  m_EditorClassIdentifier: Skyfold.Runtime::Skyfold.VisualSlots
+  allyJet: {fileID: 7519990060033352633, guid: 96efbfc4233daf444a6a47d8069b9286, type: 3}
+  allyHover: {fileID: 3359742273137416438, guid: 2e341e7705af22144abe35ec96d9398c, type: 3}
+  enemyDrone: {fileID: 555034031133268165, guid: b638f6caf4803964dbc50e9506a7f932, type: 3}
+  enemyFighter: {fileID: 1903307901756423547, guid: 2b3ee909a0bcdc24aa8c394bc3bb4d8c, type: 3}
+  enemyTurret: {fileID: 2693452347842099618, guid: ebaf213bf57a0304a841d6d945a3d29a, type: 3}
+  enemyFrigate: {fileID: 2690124537681749107, guid: 8b8cae785e0ae3643a6b8b476b8d5913, type: 3}
+  enemyJammer: {fileID: 8897641326835839995, guid: 3818040976eb8bf47979745ccb1e6fd4, type: 3}
+  bossBattery: {fileID: 8620770038645063915, guid: 7d69923db0f867249bd73f69831a97fa, type: 3}
+  bossCore: {fileID: 6711732312668514255, guid: d1637df9c98dbcc438ced2574e7981c3, type: 3}
+  carrier: {fileID: 3331932476829494558, guid: 079dd95f2b005b04aa8665cf22ce07d1, type: 3}
+  diorama: {fileID: 3084758564700069487, guid: 2ebd617cc3e6b48439d6ded4216dce81, type: 3}
+  missile: {fileID: 471094019761673025, guid: 6cfed42697baaca4c9b346466ae98f99, type: 3}

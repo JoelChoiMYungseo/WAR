@@ -1,0 +1,114 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c40584e3d0bbcc043afed4a9a692bf92, type: 3}
+  m_Name: "OP04_\uD30C\uB3C4"
+  m_EditorClassIdentifier: Skyfold.Runtime::Skyfold.OperationData
+  id: OP04
+  displayName: "\uD30C\uB3C4"
+  unlockAfter: OP03
+  timeOfDay: 1
+  timeOfDayEnd: 1
+  goal: 2
+  goalKind: 0
+  goalCount: 8
+  goalText: "12\uAE30 \uC911 8\uAE30 \uACA9\uCD94"
+  turnLimit: 7
+  executeSeconds: 5
+  endless: 0
+  bossPhases: 0
+  allies:
+  - label: Alpha
+    position: {x: -0.7, y: 0.2, z: -0.5}
+    form: 0
+    hp: 5
+    lockJet: 2
+    lockHover: 6
+    jetRange: 1
+    hoverRange: 0.12
+  - label: Bravo
+    position: {x: -0.58, y: 0.23, z: -0.35}
+    form: 0
+    hp: 5
+    lockJet: 2
+    lockHover: 6
+    jetRange: 1
+    hoverRange: 0.12
+  - label: Charlie
+    position: {x: -0.45999998, y: 0.26, z: -0.19999999}
+    form: 0
+    hp: 5
+    lockJet: 2
+    lockHover: 6
+    jetRange: 1
+    hoverRange: 0.12
+  enemies:
+  - kind: 0
+    position: {x: 0.1371491, y: 0.37970835, z: 0.4588703}
+    phase: 1
+  - kind: 0
+    position: {x: 0.0846726, y: 0.36035514, z: -0.54809964}
+    phase: 1
+  - kind: 0
+    position: {x: 0.5237254, y: 0.27672368, z: -0.5649796}
+    phase: 1
+  - kind: 0
+    position: {x: 0.22446936, y: 0.23276386, z: 0.031074148}
+    phase: 1
+  - kind: 0
+    position: {x: 0.26416022, y: 0.23651779, z: -0.5798876}
+    phase: 1
+  - kind: 0
+    position: {x: 0.41188812, y: 0.3062065, z: 0.46107376}
+    phase: 1
+  - kind: 0
+    position: {x: 0.56081665, y: 0.40719467, z: -0.5381249}
+    phase: 1
+  - kind: 0
+    position: {x: 0.4279457, y: 0.43018985, z: -0.09549519}
+    phase: 1
+  - kind: 1
+    position: {x: 0.5291327, y: 0.44991815, z: -0.28823945}
+    phase: 1
+  - kind: 1
+    position: {x: 0.5377773, y: 0.31809986, z: 0.16576324}
+    phase: 1
+  - kind: 1
+    position: {x: 0.7016427, y: 0.23359479, z: -0.34970742}
+    phase: 1
+  - kind: 1
+    position: {x: 0.74323916, y: 0.4161871, z: -0.5085515}
+    phase: 1
+  startCards:
+  - {fileID: 11400000, guid: dd57e8fc230915246b934c70e617150e, type: 2}
+  - {fileID: 11400000, guid: a2fc1493ef4f72c438e344609deb3083, type: 2}
+  - {fileID: 11400000, guid: 5f2db57b5c5749047bb9f4bbdd4c1b9e, type: 2}
+  startCardPick: 0
+  rewardCard: {fileID: 11400000, guid: dcdaf538909b93843923a2a23782acca, type: 2}
+  upgrade: 2
+  upgradeValue: 0
+  upgradeText: "\uD638\uBC84 \uD55C\uB3C4+1"
+  recommendedLock: 4
+  difficulty: 4
+  stars:
+  - type: 0
+    n: 0
+    kind: 0
+    text: "\uD074\uB9AC\uC5B4"
+  - type: 4
+    n: 4
+    kind: 0
+    text: "\uAD11\uC5ED 1\uBC1C 4\uD45C\uC801"
+  - type: 2
+    n: 5
+    kind: 0
+    text: "5\uD134 \uC774\uB0B4"
+  intent: "\uB098\uB220 \uCC1C \uAD11\uC5ED"
