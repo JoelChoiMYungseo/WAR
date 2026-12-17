@@ -1,8 +1,9 @@
 ﻿## 현재 상태
-- 완료(런5): 12 모델 텍스처화(알베도+노말+러프+emit), 베벨, 머티리얼 SKY_<모델> 1개씩, 아트규칙.md
-- 진행: 없음 / 막힘: 없음 (Preview.unity는 Play 중이라 미갱신)
-- 다음: 코드 세션 Import Data 재실행(프리팹명 동일). AI 텍스처 가능해지면 같은 파일명으로 교체
-- 산출물: Textures\ 및 Materials\SKY_<모델>.mat, 모델목록.md 텍스처 표
+- 완료: 12 모델 텍스처화(런5) + 아트 디자인 조사·규칙화 `GRAPHIC\아트디자인.md`(공학/실사/표현/체크리스트)
+- 진행: Gemini 텍스처 적용(graphic-r3) / 막힘: 없음(실사 사진은 링크·텍스트만, 일부 규칙 '미확인')
+- 판정 핵심: 아군·항모 알베도 회색(S≤.10)·바다 채도>유닛·그림자 없음·피격 플래시 무효(코드 읽기)
+- 다음: GRAPHIC P1(아군 노을 도장·바다 채도·적 어둡게·Jammer emit) / 코드 P1(플래시 이미션·경로색·그림자)
+- 산출물: Textures\, Materials\SKY_<모델>.mat, 모델목록.md 텍스처 표, 아트디자인.md ④체크리스트 29항·우선순위
 
 ## 자료조사 TOP5 (전체: Docs\Skyfold\GRAPHIC\자료조사.md)
 1. EdyJ/blender-to-unity-fbx-exporter (MIT, ★1292): Blender→Unity FBX 좌표/스케일 해결
@@ -39,3 +40,17 @@
 ### 런 6 (2026-12-17, 후속 수정)
 - Missile 미표시=TrailRenderer bounds 탓(모델 정상). Frigate 777→645, Hover 1058→926(다리 제거). 전체 예산 ≈16.9k tris, 판정 OK
 - 확대 컷 run6_missile_detail.png로 노말·스무스니스 효과 확인. skymodels3.py는 BOM 있음(exec 시 utf-8-sig)
+
+### 런 (2026-12-17, 아트 디자인 조사·규칙화 — 문서만)
+- 순서: ①공학(전투기·VTOL·항모·SPY-1·전진익) ②실사 디테일 위치 규칙 ③표현 이론(Valve TF2, Meta MR/시선/타이포, Okabe-Ito) → `GRAPHIC\아트디자인.md`
+- 확인 못 한 것은 '미확인' 표기: 패널라인·리벳 간격, 앞전 마모, 스텐실 좌표, 와이어/캐터펄트 세부, 공중요새 크기 비례. 사진은 링크만(저장 안 함)
+- 현재 파일 측정(알베도 평균색·emit 면적·BumpScale·씬 조명)과 코드 읽기로 29항 판정. 에셋·씬·코드 수정 0
+- 눈에 띄는 결함: 아군/항모 회색, Sea S.44, Jammer emit 34%, Proto/VR 그림자 없음, 프리팹 피격 플래시 무효, 경로 녹/위협 적
+- 모델 부품: 캐터펄트·앵글 스폰슨·앵글 와이어·제트 파일런 없음. skymodels2.py 소실(Drone/Gunship/Boss/Diorama 부품은 서술만 판정)
+- Gemini 텍스처가 덮어쓰면 ④ 재판정 필요. 커밋·푸시 안 함
+
+### 런 7 (Gemini 텍스처 + 디테일 노말)
+- Gemini 6종 → `Art_Source\Skyfold\gemini_src\`(gitignore), 워터마크 제거 1024 타일로 12모델 박스투영 굽기, FBX·PNG 재출력.
+- 노말=다중스케일 합성(홈·리벳·스크래치·AO캐비티+실 베벨), 강도 0.7(1.3은 과해 하향). OpenGL Y.
+- 비교컷 `Art_Source\Skyfold\shots\run7_gemini_normal_onoff.png`. 규칙은 `아트규칙.md`.
+- 한계: Unity MCP 끊김 → 새 텍스처 임포트 미검증, 노말 압축 품질(50) 상향 미적용. (d)는 고폴리 베이크 아닌 베벨+AO.
